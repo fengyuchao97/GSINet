@@ -1,7 +1,7 @@
 # GSINet
 
 ## Papers
-* Lightweight Gradual-and-Sudden Interaction Network: Focusing more Attention on Changes (Submitted to TOMM) 
+* Lightweight Gradual-and-Sudden Interaction Network: Focusing more Attention on Changes (Submitted to International Journal of Remote Sensing) 
 
 ## 1. Environment setup
 This code has been tested on on the workstation with Intel Xeon CPU E5-2690 v4 cores and two GPUs of NVIDIA TITAN V with a single 12G of video memory, Python 3.6, pytorch 1.9, CUDA 10.0, cuDNN 7.6. Please install related libraries before running this code:
